@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student Academic Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body><aside class="sidebar" id="sidebar"><h2>✦ AcadTrack</h2><p class="muted">STUDENT PORTAL</p>
+<a class="active" href="#overview">▦ Overview</a><a href="#performance">▤ Performance</a><a href="#attendance">◷ Attendance</a><a href="#assignments">☑ Assignments</a><a href="#courses">▣ Courses</a>
+<div class="side-note"><b>Need help?</b><p>Contact your academic advisor for support.</p></div><small>Student Demo · First Year</small></aside>
+<main id="overview"><header><button id="menu">☰</button><div><small>ACADEMIC PORTAL / 2026–27</small><h1>Student Dashboard</h1></div><span class="semester">Semester 1 ▾</span></header>
+<section class="welcome"><small>WEDNESDAY, DECEMBER 02, 2026</small><h2>Good morning, Student! ✨</h2><p>Here’s a snapshot of your academic progress this semester.</p></section>
+<section class="stats">
+<article><label>Overall GPA</label><strong>8.6 <small>/ 10</small></strong><em>↑ 0.4 from last semester</em><div class="bar"><i style="width:86%"></i></div></article>
+<article><label>Attendance</label><strong>92<small>%</small></strong><em>↑ 2% this month</em><div class="bar green"><i style="width:92%"></i></div></article>
+<article><label>Completed courses</label><strong>5 <small>/ 6</small></strong><em>1 course in progress</em><div class="bar orange"><i style="width:83%"></i></div></article>
+<article><label>Pending tasks</label><strong>3</strong><em>Due within 7 days</em><div class="bar blue"><i style="width:60%"></i></div></article></section>
+<section class="columns"><article class="panel" id="performance"><div class="heading"><div><h3>Academic performance</h3><p>Assessment marks</p></div><select id="period"><option value="82">This semester</option><option value="74">Last semester</option></select></div>
+<div class="chart"><div class="axis"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div><svg viewBox="0 0 600 220" preserveAspectRatio="none"><path id="area" d="M0 90 L120 70 L240 95 L360 48 L480 62 L600 30 L600 220 L0 220Z" fill="#7668e8" opacity=".12"/><polyline id="line" points="0,90 120,70 240,95 360,48 480,62 600,30" fill="none" stroke="#7668e8" stroke-width="4" stroke-linecap="round"/></svg></div><div class="legend">● Assessment score <b id="average">Average score: 82%</b></div></article>
+<article class="panel" id="attendance"><h3>Attendance overview</h3><p>Class participation this semester</p><div class="ring"><div><b>92%</b><small>Present</small></div></div><p>🟣 Present <b class="right">46 days</b></p><p>⚪ Absent <b class="right">4 days</b></p><div class="success">Great work! You are above the required 75% attendance.</div></article></section>
+<section class="columns lower"><article class="panel" id="assignments"><h3>Upcoming assignments</h3><p>Keep track of your deadlines</p>
+<div class="item"><span class="symbol">∑</span><div><b>Calculus – Problem Set 3</b><small>Mathematics · 10 questions</small></div><strong>Dec 05<small>3 days left</small></strong><label class="pending">Pending</label></div>
+<div class="item"><span class="symbol bluebg">&lt;/&gt;</span><div><b>C Programming – Lab Record</b><small>Programming · Practical</small></div><strong>Dec 07<small>5 days left</small></strong><label class="working">In progress</label></div>
+<div class="item"><span class="symbol orangebg">⚗</span><div><b>Physics – Unit 2 Report</b><small>Engineering Physics · Report</small></div><strong>Dec 09<small>7 days left</small></strong><label class="pending">Pending</label></div></article>
+<article class="panel" id="courses"><h3>My courses</h3><p>Current semester subjects</p>
+<div class="course"><b>Mathematics</b><span>88%</span><div class="bar"><i style="width:88%"></i></div></div>
+<div class="course"><b>C Programming</b><span>82%</span><div class="bar blue"><i style="width:82%"></i></div></div>
+<div class="course"><b>Engineering Physics</b><span>76%</span><div class="bar orange"><i style="width:76%"></i></div></div></article></section>
+<footer>© 2026 AcadTrack · Student Academic Dashboard <span>Demo data for educational use</span></footer></main><script src="script.js"></script></body></html>
